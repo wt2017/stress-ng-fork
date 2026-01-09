@@ -9,3 +9,6 @@ git-commit-id.h
 stress-ng
 stress-ng.exe
 *.o
+apparmor-data.h
+stress-ng-aarch64
+stress-ng-x86

@@ -1,0 +1,4 @@
+export CC=aarch64-linux-gnu-gcc
+export CXX=aarch64-linux-gnu-g++
+make clean
+STATIC=1 make -j8
